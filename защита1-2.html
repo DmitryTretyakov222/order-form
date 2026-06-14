@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Оформление заказа</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<h1 class="form-title">Оформление заказа</h1>
+
+<p class="section-title">Заполните информацию о себе</p>
+
+<div class="form-fields">
+
+    <div class="column">
+        <div class="input-field">
+            <span class="required"></span>
+            <input type="text" placeholder="* Имя">
+        </div>
+
+        <div class="input-field">
+            <span class="required"></span>
+            <input type="email" placeholder="* Email">
+        </div>
+
+        <div class="input-field">
+            <span class="required"></span>
+            <input type="tel" placeholder="* +7 (___) ___ __ __">
+        </div>
+    </div>
+
+    <div class="column">
+        <div class="select-field">
+            <select>
+                <option value="" disabled selected>* Регион</option>
+                <option value="spb">Санкт-Петербург</option>
+                <option value="moscow">Москва</option>
+                <option value="kazan">Казань</option>
+                <option value="novosibirsk">Новосибирск</option>
+            </select>
+            <div class="chevron">›</div>
+        </div>
+
+        <div class="input-field">
+            <input type="text" placeholder="* Город">
+        </div>
+
+        <div class="input-field">
+            <input type="text" placeholder="* Адрес">
+        </div>
+    </div>
+
+    <div class="column">
+        <div class="comment-field">
+            <textarea placeholder="Комментарий"></textarea>
+        </div>
+    </div>
+
+</div>
+
+<div class="bottom-section">
+
+    <!-- дотсавка -->
+<div class="delivery-section">
+
+    <p class="section-title">Выберите способ доставки</p>
+
+    <!-- Вся зона, которая будет красной при ошибке -->
+    <div class="delivery-wrapper">
+
+        <div class="delivery-buttons">
+            <button class="btn-transport">
+                <span>Транспортная доставка</span>
+            </button>
+
+            <button class="btn-pickup">
+                <span>Самовывоз</span>
+            </button>
+        </div>
+
+              <div class="delivery-info">
+
+                  <div class="zone-item pickup-info" style="display:none;">
+
+          <div class="zone-header">
+              <input type="radio" name="delivery" class="checkbox" value="0">
+
+              <span class="zone-title">
+                  Самовывоз со склада — БЕСПЛАТНО
+              </span>
+          </div>
+
+          <span class="zone-desc">
+              Склад самовывоза согласовывается с менеджером<br>
+              по телефону в момент подтверждения заказа.
+          </span>
+
+      </div>
+
+            <div class="zone-item">
+                <div class="zone-header">
+                    <input type="radio" name="delivery" class="checkbox" value="1800">
+                    <span class="zone-title">Тарифная зона 0 - 1 800 ₽</span>
+                </div>
+                <span class="zone-desc">Москва, исключая Новую Москву и Зеленоград</span>
+            </div>
+
+            <div class="zone-item">
+                <div class="zone-header">
+                    <input type="radio" name="delivery" class="checkbox" value="3500">
+                    <span class="zone-title">Тарифная зона 1 - 3 500 ₽</span>
+                </div>
+                <span class="zone-desc">Действует в пределах 30 км от МКАД</span>
+            </div>
+
+            <div class="zone-item">
+                <div class="zone-header">
+                    <input type="radio" name="delivery" class="checkbox" value="4500">
+                    <span class="zone-title">Тарифная зона 2 - 4 500 ₽</span>
+                </div>
+                <span class="zone-desc">Действует по всей территории Московской области, Новой Москвы и г. Зеленоград</span>
+            </div>
+
+            <div class="zone-item">
+                <div class="zone-header">
+                    <input type="radio" name="delivery" class="checkbox" value="1200">
+                    <span class="zone-title">Тарифная зона 3 - 1 200 ₽</span>
+                </div>
+                <span class="zone-desc">Доставка до транспортной компании.</span>
+                <span class="zone-desc-long">
+                    Доставка в регионы осуществляется транспортной
+                    компанией по выбору заказчика. Стоимость доставки
+                    в ваш город определяется индивидуально перевозчиком
+                    и оплачивается клиентом при получении товара.
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+    
+    <!-- ошибка под блоком -->
+    <div class="delivery-error-text" style="display:none;">
+        Выберите способ доставки и тариф
+    </div>
+
+</div>
+
+    <!-- способ оплаты -->
+    <div style="display:flex; flex-direction:column; gap:0;">
+
+        <div class="payment-section">
+
+            <p class="section-title">Выберите способ оплаты</p>
+
+            <div class="payment-section payment-wrapper">
+
+                <p class="section-title">Выберите способ оплаты</p>
+
+                <div class="payment-payment-methods delivery-info">
+
+                    <div class="payment-row">
+                        <div class="payment-head">
+                            <input type="radio" name="payment" class="checkbox" value="1">
+                            <span class="payment-label">СБП, QR-код</span>
+                        </div>
+                    </div>
+
+                    <div class="payment-row">
+                        <div class="payment-head">
+                            <input type="radio" name="payment" class="checkbox" value="2">
+                            <span class="payment-label">Оплата при получении</span>
+                        </div>
+                    </div>
+
+                    <div class="payment-card-row">
+                        <div class="payment-card-head">
+                            <input type="radio" name="payment" class="checkbox" value="3">
+                            <span class="payment-label">Банковская карта</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="delivery-error-text payment-error-text" style="display:none;">
+                    Выберите способ оплаты
+                </div>
+
+            </div>
+        </div>
+
+        <div class="right-column">
+
+            <div class="amount-section">
+                <div class="amount-head">
+                    <span class="amount-title">Итого</span>
+                    <span class="amount-subtitle">С учётом стоимости доставки</span>
+                </div>
+                <span class="amount-value">7 000 ₽</span>
+            </div>
+
+            <button class="btn-order">
+                <span>Оформить заказ</span>
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

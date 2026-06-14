@@ -1,0 +1,449 @@
+body {
+    font-family: 'Manrope', sans-serif;
+    background: #f5f5f7;
+    padding: 40px 100px;
+    min-height: 100vh;
+}
+
+.form-title {
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 46px;
+    line-height: 130%;
+    text-transform: uppercase;
+    color: #000000;
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 130%;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+.form-fields {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 67px;
+    margin-bottom: 50px;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    width: 527px;
+}
+
+.input-field,
+.select-field {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 19px 40px 20px;
+    gap: 10px;
+    width: 527px;
+    height: 71px;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    border-radius: 50px;
+    background: #fff;
+}
+
+.input-field input,
+.select-field select {
+    border: none;
+    outline: none;
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 150%;
+    color: #000000;
+    width: 100%;
+    background: transparent;
+}
+
+.input-field input::placeholder,
+.comment-field textarea::placeholder {
+    color: #000000;
+}
+
+.input-field .required {
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 150%;
+    color: #EA001B;
+    white-space: nowrap;
+}
+
+.select-field {
+    cursor: pointer;
+    position: relative;
+}
+
+.select-field select {
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+}
+
+.select-field .chevron {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: #000;
+    font-weight: bold;
+}
+
+.comment-field {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 30px 40px 20px;
+    gap: 10px;
+    width: 527px;
+    height: 293px;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+    background: #fff;
+}
+
+.comment-field textarea {
+    border: none;
+    outline: none;
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 150%;
+    color: #000000;
+    width: 100%;
+    height: 100%;
+    resize: none;
+    background: transparent;
+}
+
+.bottom-section {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 100px;
+}
+
+.delivery-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    width: 654px;
+}
+
+.delivery-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.btn-transport,
+.btn-pickup,
+.btn-order {
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+    font-family: 'Manrope', sans-serif;
+}
+
+.btn-transport,
+.btn-pickup {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 59px;
+    border-radius: 50px;
+    border: 1px solid #000000;
+    background: #fff;
+}
+
+.btn-transport {
+    padding: 16px 68px;
+}
+
+.btn-pickup {
+    padding: 16px 40px;
+}
+
+.btn-transport span,
+.btn-pickup span {
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 130%;
+    text-transform: uppercase;
+    color: #000000;
+    transition: 0.2s ease;
+}
+
+.btn-transport.active,
+.btn-pickup.active {
+    background: #000000;
+    border-color: #000000;
+}
+
+.btn-transport.active span,
+.btn-pickup.active span {
+    color: #FFFFFF;
+}
+
+.delivery-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 10px;
+    gap: 33px;
+}
+
+.pickup-info {
+    display: none;
+}
+
+.pickup-title {
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 130%;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.pickup-desc {
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 150%;
+    color: #000000;
+}
+
+.zone-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.zone-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.checkbox {
+    width: 25px;
+    height: 25px;
+    box-sizing: border-box;
+    border: 1px solid #000000;
+    border-radius: 50%;
+    flex-shrink: 0;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    position: relative;
+    background: #fff;
+}
+
+.checkbox:checked {
+    background: #000;
+    border-color: #000;
+}
+
+.checkbox:checked::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 9px;
+    height: 9px;
+    background: #fff;
+    border-radius: 50%;
+}
+
+.zone-title,
+.zone-desc,
+.zone-desc-long {
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-size: 21px;
+    line-height: 150%;
+    color: #000000;
+}
+
+.zone-title {
+    font-weight: 600;
+    line-height: 130%;
+}
+
+.zone-desc-long {
+    max-width: 588px;
+}
+
+.payment-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    width: 753px;
+}
+
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 38px;
+}
+
+.payment-row,
+.payment-card-row,
+.payment-head,
+.payment-card-head {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.payment-label {
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 130%;
+    color: #000000;
+}
+
+.amount-section {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 86px;
+    margin-top: 40px;
+}
+
+.amount-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.amount-title {
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 38px;
+    line-height: 130%;
+    text-transform: uppercase;
+    color: #000000;
+}
+
+.amount-subtitle {
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 150%;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.amount-value {
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 38px;
+    line-height: 130%;
+    text-align: right;
+    text-transform: uppercase;
+    color: #000000;
+}
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.btn-order {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 19px 30px 20px;
+    gap: 16px;
+    width: 517px;
+    height: 71px;
+    background: #000000;
+    border-radius: 50px;
+    margin-top: 30px;
+}
+
+.btn-order span {
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 150%;
+    color: #FFFFFF;
+}
+
+.input-error {
+    border: 2px solid #EA001B !important;
+}
+
+.error-text {
+    color: #EA001B;
+    font-size: 18px;
+    margin-top: -20px;
+    padding-left: 20px;
+    font-family: 'Manrope', sans-serif;
+}
+
+.delivery-error {
+    border: 2px solid #EA001B !important;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.delivery-error-text {
+    color: #EA001B;
+    font-size: 18px;
+    margin-top: -20px;
+    font-family: 'Manrope', sans-serif;
+}
+
+.payment-error-text {
+    color: #EA001B;
+    font-size: 18px;
+    margin-top: -20px;
+    font-family: 'Manrope', sans-serif;
+}
